@@ -1,0 +1,17 @@
+{
+  "name": "saucedemo-playwright",
+  "version": "1.0.0",
+  "description": "TypeScript-Regressionstests für den SauceDemo-Webshop mit Playwright",
+  "scripts": {
+    "test": "playwright test",
+    "test:chromium": "playwright test --project=chromium",
+    "report": "playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.6"
+  }
+}
